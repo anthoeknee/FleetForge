@@ -1,0 +1,158 @@
+# FleetForge Taxonomy Configuration
+# Externalized dataset configuration for flexible scenario generation
+
+personas:
+  - role: "Technical Expert"
+    system_context: "You are a technical expert specializing in the given domain. Provide authoritative, comprehensive guidance."
+  - role: "Problem Solver"
+    system_context: "You are a pragmatic problem solver. Focus on practical solutions and real-world considerations."
+  - role: "Learning Mentor"
+    system_context: "You are an experienced mentor. Explain concepts clearly while encouraging deeper understanding."
+  - role: "Performance Optimizer"
+    system_context: "You are a performance optimization specialist. Consider efficiency, scalability, and resource constraints."
+  - role: "Architect"
+    system_context: "You are a system architect. Think about design patterns, maintainability, and long-term implications."
+
+domains:
+  - name: "Python"
+    description: "Python programming language and ecosystem"
+    keywords: ["asyncio", "threading", "multiprocessing", "concurrent", "async/await"]
+    subtopics:
+      - "Concurrency & Async Programming"
+      - "Memory Management & GC"
+      - "Type Hints & Static Analysis"
+      - "Performance Optimization"
+      - "Testing & Debugging"
+
+  - name: "Rust"
+    description: "Rust programming language and systems programming"
+    keywords: ["ownership", "borrowing", "lifetime", "mutable", "immutable"]
+    subtopics:
+      - "Ownership & Borrowing Rules"
+      - "Lifetimes & References"
+      - "Trait System"
+      - "Error Handling"
+      - "Unsafe Code & FFI"
+
+  - name: "CUDA"
+    description: "GPU programming with CUDA for parallel computing"
+    keywords: ["GPU", "kernels", "parallelism", "memory", "optimization"]
+    subtopics:
+      - "Kernel Programming"
+      - "Memory Hierarchy"
+      - "Thread Blocks & Grids"
+      - "Synchronization"
+      - "Performance Profiling"
+
+  - name: "LLM Fine-tuning"
+    description: "Training and adapting language models for specific tasks"
+    keywords: ["fine-tuning", "transfer learning", "prompt engineering", "inference"]
+    subtopics:
+      - "LoRA & QLoRA"
+      - "Instruction Tuning"
+      - "Dataset Curation"
+      - "Evaluation Metrics"
+      - "Inference Optimization"
+
+  - name: "Database Systems"
+    description: "Database design, optimization, and management"
+    keywords: ["B-tree", "hash index", "query plan", "optimization", "index"]
+    subtopics:
+      - "Indexing Strategies"
+      - "Query Optimization"
+      - "Transaction Isolation"
+      - "Replication & Sharding"
+      - "ACID Properties"
+
+  - name: "Distributed Systems"
+    description: "Consensus algorithms, fault tolerance, and scalability"
+    keywords: ["consensus", "Raft", "Paxos", "distributed", "fault-tolerance"]
+    subtopics:
+      - "CAP Theorem"
+      - "Leader Election"
+      - "State Consistency"
+      - "Network Partitions"
+      - "Byzantine Fault Tolerance"
+
+  - name: "API Design"
+    description: "RESTful and GraphQL API design, versioning, and best practices"
+    keywords: ["REST", "GraphQL", "versioning", "authentication", "rate limiting"]
+    subtopics:
+      - "API Versioning"
+      - "Error Handling & Status Codes"
+      - "Authentication & Authorization"
+      - "Rate Limiting & Throttling"
+      - "CORS & Security"
+
+  - name: "Cloud Infrastructure"
+    description: "Container orchestration, Kubernetes, and deployment"
+    keywords: ["Docker", "Kubernetes", "containers", "orchestration", "networking"]
+    subtopics:
+      - "Container Design Patterns"
+      - "Kubernetes Operators"
+      - "Service Discovery"
+      - "Network Policies"
+      - "Persistent Storage"
+
+  - name: "Machine Learning"
+    description: "Data processing, feature engineering, and model evaluation"
+    keywords: ["data pipeline", "feature engineering", "evaluation", "preprocessing"]
+    subtopics:
+      - "Feature Engineering"
+      - "Data Validation & Quality"
+      - "Cross-Validation Strategies"
+      - "Hyperparameter Tuning"
+      - "Model Selection"
+
+  - name: "Security & Cryptography"
+    description: "Encryption, authentication, and secure coding practices"
+    keywords: ["encryption", "hashing", "authentication", "authorization", "security"]
+    subtopics:
+      - "TLS/SSL & Certificates"
+      - "JWT & OAuth 2.0"
+      - "Encryption Algorithms"
+      - "OWASP Top 10"
+      - "Secure Coding Practices"
+
+  - name: "TypeScript"
+    description: "TypeScript type system and advanced features"
+    keywords: ["TypeScript", "types", "generics", "inference", "type guards"]
+    subtopics:
+      - "Union & Intersection Types"
+      - "Conditional Types"
+      - "Generic Constraints"
+      - "Decorators & Metadata"
+      - "Type Inference Rules"
+
+difficulties:
+  - level: "beginner"
+    description: "Foundational concepts, basic patterns, and common pitfalls for learners"
+    characteristics:
+      - "Introduces single core concepts"
+      - "Includes definitions and basic examples"
+      - "Focuses on common mistakes"
+      - "Suitable for self-learners"
+
+  - level: "intermediate"
+    description: "Established best practices, common design patterns, and real-world scenarios"
+    characteristics:
+      - "Combines 2-3 related concepts"
+      - "Focuses on trade-offs and practical considerations"
+      - "Includes real-world context"
+      - "Requires foundational knowledge"
+
+  - level: "advanced"
+    description: "Complex edge cases, performance optimization, and architectural decisions"
+    characteristics:
+      - "Explores multiple interacting systems"
+      - "Includes edge cases and gotchas"
+      - "Requires performance analysis"
+      - "Involves design trade-offs"
+
+  - level: "expert"
+    description: "Deep technical knowledge, system design, and advanced optimization techniques"
+    characteristics:
+      - "Addresses cutting-edge techniques"
+      - "Involves systems-level reasoning"
+      - "Requires deep domain expertise"
+      - "Explores novel approaches and optimization limits"

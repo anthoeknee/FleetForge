@@ -1,0 +1,163 @@
+2025-11-25 19:05:55 | INFO     | __main__:setup_logging:52 - Logging configured: console=INFO, file=logs/fleetforge.log
+2025-11-25 19:05:55 | INFO     | __main__:generate:191 - ================================================================================
+2025-11-25 19:05:55 | INFO     | __main__:generate:192 - FleetForge Synthetic Data Generator
+2025-11-25 19:05:55 | INFO     | __main__:generate:193 - ================================================================================
+2025-11-25 19:05:55 | INFO     | __main__:generate:194 - Configuration: count=50, output=output/dataset.jsonl
+2025-11-25 19:05:55 | WARNING  | __main__:generate:202 - OPENAI_API_KEY not set, Judge provider may fail
+2025-11-25 19:05:55 | INFO     | __main__:run_pipeline:114 - Initializing LLM providers...
+2025-11-25 19:05:55 | DEBUG    | src.limiter:__init__:53 - DualRateLimiter initialized: max_rpm=30, max_tpm=12000
+2025-11-25 19:05:55 | INFO     | src.providers:__init__:81 - Initialized GroqProvider with model=llama-3.3-70b-versatile, rpm=30, tpm=12000
+2025-11-25 19:05:55 | DEBUG    | src.limiter:__init__:53 - DualRateLimiter initialized: max_rpm=30, max_tpm=10000
+2025-11-25 19:05:55 | INFO     | src.providers:__init__:192 - Initialized CerebrasProvider with model=coder-70b, rpm=30, tpm=10000
+2025-11-25 19:05:55 | DEBUG    | src.limiter:__init__:53 - DualRateLimiter initialized: max_rpm=200, max_tpm=90000
+2025-11-25 19:05:55 | INFO     | src.providers:__init__:302 - Initialized OpenAIProvider with model=gpt-3.5-turbo, rpm=200, tpm=90000
+2025-11-25 19:05:55 | INFO     | src.brain:__init__:106 - Initialized TaxonomyGenerator: 11 domains, 5 personas, 4 difficulties (loaded from /home/anthony/Code/FleetForge/taxonomy.yaml)
+2025-11-25 19:05:55 | INFO     | src.pipeline:_load_existing_state:93 - No existing output file: output/dataset.jsonl (fresh start)
+2025-11-25 19:05:55 | INFO     | src.pipeline:__init__:76 - Initialized Pipeline: output_file=output/dataset.jsonl, quality_threshold=4.0, existing_samples=0, unique_prompts_cached=0
+2025-11-25 19:05:55 | INFO     | __main__:run_pipeline:139 - Pipeline initialized: generating 50 samples to output/dataset.jsonl
+2025-11-25 19:05:55 | INFO     | src.pipeline:run:451 - Starting pipeline: target=50 total, existing=0, new_needed=50, actors=5
+2025-11-25 19:05:55 | INFO     | src.pipeline:brain_worker:171 - Brain worker starting: generating 50 unique scenarios
+2025-11-25 19:05:55 | INFO     | src.pipeline:brain_worker:172 - Target: 50 new samples (plus 0 existing)
+2025-11-25 19:05:55 | DEBUG    | src.brain:generate_seed_prompt:227 - Generated seed prompt: topic=TypeScript, difficulty=advanced, persona=Architect, include_subtopic=True
+2025-11-25 19:05:55 | DEBUG    | src.pipeline:brain_worker:222 - Brain queued unique scenario task_000000: TypeScript (advanced) (1/50)
+2025-11-25 19:05:55 | DEBUG    | src.brain:generate_seed_prompt:227 - Generated seed prompt: topic=LLM Fine-tuning, difficulty=beginner, persona=Technical Expert, include_subtopic=True
+2025-11-25 19:05:55 | DEBUG    | src.pipeline:brain_worker:222 - Brain queued unique scenario task_000001: LLM Fine-tuning (beginner) (2/50)
+2025-11-25 19:05:55 | DEBUG    | src.brain:generate_seed_prompt:227 - Generated seed prompt: topic=API Design, difficulty=advanced, persona=Performance Optimizer, include_subtopic=True
+2025-11-25 19:05:55 | DEBUG    | src.pipeline:brain_worker:222 - Brain queued unique scenario task_000002: API Design (advanced) (3/50)
+2025-11-25 19:05:55 | DEBUG    | src.brain:generate_seed_prompt:227 - Generated seed prompt: topic=TypeScript, difficulty=advanced, persona=Learning Mentor, include_subtopic=True
+2025-11-25 19:05:55 | DEBUG    | src.pipeline:brain_worker:222 - Brain queued unique scenario task_000003: TypeScript (advanced) (4/50)
+2025-11-25 19:05:55 | DEBUG    | src.brain:generate_seed_prompt:227 - Generated seed prompt: topic=Security & Cryptography, difficulty=advanced, persona=Learning Mentor, include_subtopic=True
+2025-11-25 19:05:55 | DEBUG    | src.pipeline:brain_worker:222 - Brain queued unique scenario task_000004: Security & Cryptography (advanced) (5/50)
+2025-11-25 19:05:55 | DEBUG    | src.brain:generate_seed_prompt:227 - Generated seed prompt: topic=API Design, difficulty=beginner, persona=Technical Expert, include_subtopic=True
+2025-11-25 19:05:55 | DEBUG    | src.pipeline:brain_worker:222 - Brain queued unique scenario task_000005: API Design (beginner) (6/50)
+2025-11-25 19:05:55 | DEBUG    | src.brain:generate_seed_prompt:227 - Generated seed prompt: topic=TypeScript, difficulty=intermediate, persona=Problem Solver, include_subtopic=True
+2025-11-25 19:05:55 | DEBUG    | src.pipeline:brain_worker:222 - Brain queued unique scenario task_000006: TypeScript (intermediate) (7/50)
+2025-11-25 19:05:55 | DEBUG    | src.brain:generate_seed_prompt:227 - Generated seed prompt: topic=Database Systems, difficulty=advanced, persona=Architect, include_subtopic=True
+2025-11-25 19:05:55 | DEBUG    | src.pipeline:brain_worker:222 - Brain queued unique scenario task_000007: Database Systems (advanced) (8/50)
+2025-11-25 19:05:55 | DEBUG    | src.brain:generate_seed_prompt:227 - Generated seed prompt: topic=Distributed Systems, difficulty=beginner, persona=Problem Solver, include_subtopic=True
+2025-11-25 19:05:55 | DEBUG    | src.pipeline:brain_worker:222 - Brain queued unique scenario task_000008: Distributed Systems (beginner) (9/50)
+2025-11-25 19:05:55 | DEBUG    | src.brain:generate_seed_prompt:227 - Generated seed prompt: topic=Rust, difficulty=intermediate, persona=Architect, include_subtopic=True
+2025-11-25 19:05:55 | DEBUG    | src.pipeline:brain_worker:222 - Brain queued unique scenario task_000009: Rust (intermediate) (10/50)
+2025-11-25 19:05:55 | DEBUG    | src.brain:generate_seed_prompt:227 - Generated seed prompt: topic=LLM Fine-tuning, difficulty=intermediate, persona=Technical Expert, include_subtopic=True
+2025-11-25 19:05:55 | DEBUG    | src.pipeline:brain_worker:222 - Brain queued unique scenario task_000010: LLM Fine-tuning (intermediate) (11/50)
+2025-11-25 19:05:55 | DEBUG    | src.brain:generate_seed_prompt:227 - Generated seed prompt: topic=CUDA, difficulty=advanced, persona=Problem Solver, include_subtopic=True
+2025-11-25 19:05:55 | DEBUG    | src.pipeline:brain_worker:222 - Brain queued unique scenario task_000011: CUDA (advanced) (12/50)
+2025-11-25 19:05:55 | DEBUG    | src.brain:generate_seed_prompt:227 - Generated seed prompt: topic=TypeScript, difficulty=expert, persona=Performance Optimizer, include_subtopic=True
+2025-11-25 19:05:55 | DEBUG    | src.pipeline:brain_worker:222 - Brain queued unique scenario task_000012: TypeScript (expert) (13/50)
+2025-11-25 19:05:55 | DEBUG    | src.brain:generate_seed_prompt:227 - Generated seed prompt: topic=Cloud Infrastructure, difficulty=intermediate, persona=Technical Expert, include_subtopic=True
+2025-11-25 19:05:55 | DEBUG    | src.pipeline:brain_worker:222 - Brain queued unique scenario task_000013: Cloud Infrastructure (intermediate) (14/50)
+2025-11-25 19:05:55 | DEBUG    | src.brain:generate_seed_prompt:227 - Generated seed prompt: topic=TypeScript, difficulty=expert, persona=Performance Optimizer, include_subtopic=True
+2025-11-25 19:05:55 | DEBUG    | src.pipeline:brain_worker:222 - Brain queued unique scenario task_000014: TypeScript (expert) (15/50)
+2025-11-25 19:05:55 | DEBUG    | src.brain:generate_seed_prompt:227 - Generated seed prompt: topic=Rust, difficulty=advanced, persona=Learning Mentor, include_subtopic=True
+2025-11-25 19:05:55 | DEBUG    | src.pipeline:brain_worker:222 - Brain queued unique scenario task_000015: Rust (advanced) (16/50)
+2025-11-25 19:05:55 | DEBUG    | src.brain:generate_seed_prompt:227 - Generated seed prompt: topic=Cloud Infrastructure, difficulty=expert, persona=Architect, include_subtopic=True
+2025-11-25 19:05:55 | DEBUG    | src.pipeline:brain_worker:222 - Brain queued unique scenario task_000016: Cloud Infrastructure (expert) (17/50)
+2025-11-25 19:05:55 | DEBUG    | src.brain:generate_seed_prompt:227 - Generated seed prompt: topic=LLM Fine-tuning, difficulty=beginner, persona=Architect, include_subtopic=True
+2025-11-25 19:05:55 | DEBUG    | src.pipeline:brain_worker:222 - Brain queued unique scenario task_000017: LLM Fine-tuning (beginner) (18/50)
+2025-11-25 19:05:55 | DEBUG    | src.brain:generate_seed_prompt:227 - Generated seed prompt: topic=Python, difficulty=beginner, persona=Architect, include_subtopic=True
+2025-11-25 19:05:55 | DEBUG    | src.pipeline:brain_worker:222 - Brain queued unique scenario task_000018: Python (beginner) (19/50)
+2025-11-25 19:05:55 | DEBUG    | src.brain:generate_seed_prompt:227 - Generated seed prompt: topic=Machine Learning, difficulty=advanced, persona=Problem Solver, include_subtopic=True
+2025-11-25 19:05:55 | DEBUG    | src.pipeline:brain_worker:222 - Brain queued unique scenario task_000019: Machine Learning (advanced) (20/50)
+2025-11-25 19:05:55 | DEBUG    | src.brain:generate_seed_prompt:227 - Generated seed prompt: topic=TypeScript, difficulty=expert, persona=Learning Mentor, include_subtopic=True
+2025-11-25 19:05:55 | DEBUG    | src.pipeline:brain_worker:222 - Brain queued unique scenario task_000020: TypeScript (expert) (21/50)
+2025-11-25 19:05:55 | DEBUG    | src.brain:generate_seed_prompt:227 - Generated seed prompt: topic=LLM Fine-tuning, difficulty=advanced, persona=Performance Optimizer, include_subtopic=True
+2025-11-25 19:05:55 | DEBUG    | src.pipeline:brain_worker:222 - Brain queued unique scenario task_000021: LLM Fine-tuning (advanced) (22/50)
+2025-11-25 19:05:55 | DEBUG    | src.brain:generate_seed_prompt:227 - Generated seed prompt: topic=CUDA, difficulty=beginner, persona=Learning Mentor, include_subtopic=True
+2025-11-25 19:05:55 | DEBUG    | src.pipeline:brain_worker:222 - Brain queued unique scenario task_000022: CUDA (beginner) (23/50)
+2025-11-25 19:05:55 | DEBUG    | src.brain:generate_seed_prompt:227 - Generated seed prompt: topic=Rust, difficulty=expert, persona=Learning Mentor, include_subtopic=True
+2025-11-25 19:05:55 | DEBUG    | src.pipeline:brain_worker:222 - Brain queued unique scenario task_000023: Rust (expert) (24/50)
+2025-11-25 19:05:55 | DEBUG    | src.brain:generate_seed_prompt:227 - Generated seed prompt: topic=API Design, difficulty=beginner, persona=Architect, include_subtopic=True
+2025-11-25 19:05:55 | DEBUG    | src.pipeline:brain_worker:222 - Brain queued unique scenario task_000024: API Design (beginner) (25/50)
+2025-11-25 19:05:55 | DEBUG    | src.brain:generate_seed_prompt:227 - Generated seed prompt: topic=Security & Cryptography, difficulty=intermediate, persona=Learning Mentor, include_subtopic=True
+2025-11-25 19:05:55 | DEBUG    | src.pipeline:brain_worker:222 - Brain queued unique scenario task_000025: Security & Cryptography (intermediate) (26/50)
+2025-11-25 19:05:55 | DEBUG    | src.brain:generate_seed_prompt:227 - Generated seed prompt: topic=Distributed Systems, difficulty=intermediate, persona=Technical Expert, include_subtopic=True
+2025-11-25 19:05:55 | DEBUG    | src.pipeline:brain_worker:222 - Brain queued unique scenario task_000026: Distributed Systems (intermediate) (27/50)
+2025-11-25 19:05:55 | DEBUG    | src.brain:generate_seed_prompt:227 - Generated seed prompt: topic=Security & Cryptography, difficulty=advanced, persona=Learning Mentor, include_subtopic=True
+2025-11-25 19:05:55 | DEBUG    | src.pipeline:brain_worker:222 - Brain queued unique scenario task_000027: Security & Cryptography (advanced) (28/50)
+2025-11-25 19:05:55 | DEBUG    | src.brain:generate_seed_prompt:227 - Generated seed prompt: topic=API Design, difficulty=beginner, persona=Architect, include_subtopic=True
+2025-11-25 19:05:55 | DEBUG    | src.pipeline:brain_worker:200 - Duplicate prompt detected (retry 1), regenerating... (28/50 unique)
+2025-11-25 19:05:55 | DEBUG    | src.brain:generate_seed_prompt:227 - Generated seed prompt: topic=Cloud Infrastructure, difficulty=expert, persona=Problem Solver, include_subtopic=True
+2025-11-25 19:05:55 | DEBUG    | src.pipeline:brain_worker:222 - Brain queued unique scenario task_000028: Cloud Infrastructure (expert) (29/50)
+2025-11-25 19:05:55 | DEBUG    | src.brain:generate_seed_prompt:227 - Generated seed prompt: topic=Machine Learning, difficulty=advanced, persona=Learning Mentor, include_subtopic=True
+2025-11-25 19:05:55 | DEBUG    | src.pipeline:brain_worker:222 - Brain queued unique scenario task_000029: Machine Learning (advanced) (30/50)
+2025-11-25 19:05:55 | DEBUG    | src.brain:generate_seed_prompt:227 - Generated seed prompt: topic=Distributed Systems, difficulty=advanced, persona=Learning Mentor, include_subtopic=True
+2025-11-25 19:05:55 | DEBUG    | src.pipeline:brain_worker:222 - Brain queued unique scenario task_000030: Distributed Systems (advanced) (31/50)
+2025-11-25 19:05:55 | DEBUG    | src.brain:generate_seed_prompt:227 - Generated seed prompt: topic=Cloud Infrastructure, difficulty=intermediate, persona=Performance Optimizer, include_subtopic=True
+2025-11-25 19:05:55 | DEBUG    | src.pipeline:brain_worker:222 - Brain queued unique scenario task_000031: Cloud Infrastructure (intermediate) (32/50)
+2025-11-25 19:05:55 | DEBUG    | src.brain:generate_seed_prompt:227 - Generated seed prompt: topic=Machine Learning, difficulty=advanced, persona=Learning Mentor, include_subtopic=True
+2025-11-25 19:05:55 | DEBUG    | src.pipeline:brain_worker:200 - Duplicate prompt detected (retry 2), regenerating... (32/50 unique)
+2025-11-25 19:05:55 | DEBUG    | src.brain:generate_seed_prompt:227 - Generated seed prompt: topic=LLM Fine-tuning, difficulty=intermediate, persona=Learning Mentor, include_subtopic=True
+2025-11-25 19:05:55 | DEBUG    | src.pipeline:brain_worker:222 - Brain queued unique scenario task_000032: LLM Fine-tuning (intermediate) (33/50)
+2025-11-25 19:05:55 | DEBUG    | src.brain:generate_seed_prompt:227 - Generated seed prompt: topic=Distributed Systems, difficulty=intermediate, persona=Learning Mentor, include_subtopic=True
+2025-11-25 19:05:55 | DEBUG    | src.pipeline:brain_worker:222 - Brain queued unique scenario task_000033: Distributed Systems (intermediate) (34/50)
+2025-11-25 19:05:55 | DEBUG    | src.brain:generate_seed_prompt:227 - Generated seed prompt: topic=Cloud Infrastructure, difficulty=beginner, persona=Architect, include_subtopic=True
+2025-11-25 19:05:55 | DEBUG    | src.pipeline:brain_worker:222 - Brain queued unique scenario task_000034: Cloud Infrastructure (beginner) (35/50)
+2025-11-25 19:05:55 | DEBUG    | src.brain:generate_seed_prompt:227 - Generated seed prompt: topic=LLM Fine-tuning, difficulty=advanced, persona=Technical Expert, include_subtopic=True
+2025-11-25 19:05:55 | DEBUG    | src.pipeline:brain_worker:222 - Brain queued unique scenario task_000035: LLM Fine-tuning (advanced) (36/50)
+2025-11-25 19:05:55 | DEBUG    | src.brain:generate_seed_prompt:227 - Generated seed prompt: topic=TypeScript, difficulty=beginner, persona=Problem Solver, include_subtopic=True
+2025-11-25 19:05:55 | DEBUG    | src.pipeline:brain_worker:222 - Brain queued unique scenario task_000036: TypeScript (beginner) (37/50)
+2025-11-25 19:05:55 | DEBUG    | src.brain:generate_seed_prompt:227 - Generated seed prompt: topic=Rust, difficulty=beginner, persona=Technical Expert, include_subtopic=True
+2025-11-25 19:05:55 | DEBUG    | src.pipeline:brain_worker:222 - Brain queued unique scenario task_000037: Rust (beginner) (38/50)
+2025-11-25 19:05:55 | DEBUG    | src.brain:generate_seed_prompt:227 - Generated seed prompt: topic=Cloud Infrastructure, difficulty=intermediate, persona=Performance Optimizer, include_subtopic=True
+2025-11-25 19:05:55 | DEBUG    | src.pipeline:brain_worker:222 - Brain queued unique scenario task_000038: Cloud Infrastructure (intermediate) (39/50)
+2025-11-25 19:05:55 | DEBUG    | src.brain:generate_seed_prompt:227 - Generated seed prompt: topic=Machine Learning, difficulty=intermediate, persona=Learning Mentor, include_subtopic=True
+2025-11-25 19:05:55 | DEBUG    | src.pipeline:brain_worker:222 - Brain queued unique scenario task_000039: Machine Learning (intermediate) (40/50)
+2025-11-25 19:05:55 | DEBUG    | src.brain:generate_seed_prompt:227 - Generated seed prompt: topic=API Design, difficulty=expert, persona=Performance Optimizer, include_subtopic=True
+2025-11-25 19:05:55 | DEBUG    | src.pipeline:brain_worker:222 - Brain queued unique scenario task_000040: API Design (expert) (41/50)
+2025-11-25 19:05:55 | DEBUG    | src.brain:generate_seed_prompt:227 - Generated seed prompt: topic=Cloud Infrastructure, difficulty=intermediate, persona=Technical Expert, include_subtopic=True
+2025-11-25 19:05:55 | DEBUG    | src.pipeline:brain_worker:222 - Brain queued unique scenario task_000041: Cloud Infrastructure (intermediate) (42/50)
+2025-11-25 19:05:55 | DEBUG    | src.brain:generate_seed_prompt:227 - Generated seed prompt: topic=Cloud Infrastructure, difficulty=advanced, persona=Problem Solver, include_subtopic=True
+2025-11-25 19:05:55 | DEBUG    | src.pipeline:brain_worker:222 - Brain queued unique scenario task_000042: Cloud Infrastructure (advanced) (43/50)
+2025-11-25 19:05:55 | DEBUG    | src.brain:generate_seed_prompt:227 - Generated seed prompt: topic=Database Systems, difficulty=advanced, persona=Problem Solver, include_subtopic=True
+2025-11-25 19:05:55 | DEBUG    | src.pipeline:brain_worker:222 - Brain queued unique scenario task_000043: Database Systems (advanced) (44/50)
+2025-11-25 19:05:55 | DEBUG    | src.brain:generate_seed_prompt:227 - Generated seed prompt: topic=Python, difficulty=expert, persona=Learning Mentor, include_subtopic=True
+2025-11-25 19:05:55 | DEBUG    | src.pipeline:brain_worker:222 - Brain queued unique scenario task_000044: Python (expert) (45/50)
+2025-11-25 19:05:55 | DEBUG    | src.brain:generate_seed_prompt:227 - Generated seed prompt: topic=Cloud Infrastructure, difficulty=beginner, persona=Technical Expert, include_subtopic=True
+2025-11-25 19:05:55 | DEBUG    | src.pipeline:brain_worker:222 - Brain queued unique scenario task_000045: Cloud Infrastructure (beginner) (46/50)
+2025-11-25 19:05:55 | DEBUG    | src.brain:generate_seed_prompt:227 - Generated seed prompt: topic=Distributed Systems, difficulty=beginner, persona=Performance Optimizer, include_subtopic=True
+2025-11-25 19:05:55 | DEBUG    | src.pipeline:brain_worker:222 - Brain queued unique scenario task_000046: Distributed Systems (beginner) (47/50)
+2025-11-25 19:05:55 | DEBUG    | src.brain:generate_seed_prompt:227 - Generated seed prompt: topic=Rust, difficulty=intermediate, persona=Problem Solver, include_subtopic=True
+2025-11-25 19:05:55 | DEBUG    | src.pipeline:brain_worker:222 - Brain queued unique scenario task_000047: Rust (intermediate) (48/50)
+2025-11-25 19:05:55 | DEBUG    | src.brain:generate_seed_prompt:227 - Generated seed prompt: topic=API Design, difficulty=intermediate, persona=Problem Solver, include_subtopic=True
+2025-11-25 19:05:55 | DEBUG    | src.pipeline:brain_worker:222 - Brain queued unique scenario task_000048: API Design (intermediate) (49/50)
+2025-11-25 19:05:55 | DEBUG    | src.brain:generate_seed_prompt:227 - Generated seed prompt: topic=Database Systems, difficulty=intermediate, persona=Learning Mentor, include_subtopic=True
+2025-11-25 19:05:55 | DEBUG    | src.pipeline:brain_worker:222 - Brain queued unique scenario task_000049: Database Systems (intermediate) (50/50)
+2025-11-25 19:05:55 | INFO     | src.pipeline:brain_worker:180 - Successfully queued 50 unique scenarios
+2025-11-25 19:05:55 | INFO     | src.pipeline:brain_worker:238 - Generated 50 unique scenarios (retries due to duplicates: 2)
+2025-11-25 19:05:55 | INFO     | src.pipeline:brain_worker:246 - Brain worker completed
+2025-11-25 19:05:55 | INFO     | src.pipeline:actor_worker:257 - Actor worker 0 started
+2025-11-25 19:05:55 | DEBUG    | src.limiter:acquire:135 - Acquired tokens: rpm_remaining=29.00, tpm_remaining=7718.00
+2025-11-25 19:05:55 | DEBUG    | src.providers:generate:230 - Generating response from Cerebras with 2 messages
+2025-11-25 19:05:55 | INFO     | src.pipeline:actor_worker:257 - Actor worker 1 started
+2025-11-25 19:05:55 | DEBUG    | src.limiter:acquire:135 - Acquired tokens: rpm_remaining=28.09, tpm_remaining=5453.56
+2025-11-25 19:05:55 | DEBUG    | src.providers:generate:230 - Generating response from Cerebras with 2 messages
+2025-11-25 19:05:55 | INFO     | src.pipeline:actor_worker:257 - Actor worker 2 started
+2025-11-25 19:05:55 | DEBUG    | src.limiter:acquire:135 - Acquired tokens: rpm_remaining=27.09, tpm_remaining=3164.80
+2025-11-25 19:05:55 | DEBUG    | src.providers:generate:230 - Generating response from Cerebras with 2 messages
+2025-11-25 19:05:55 | INFO     | src.pipeline:actor_worker:257 - Actor worker 3 started
+2025-11-25 19:05:55 | DEBUG    | src.limiter:acquire:135 - Acquired tokens: rpm_remaining=26.09, tpm_remaining=882.14
+2025-11-25 19:05:55 | DEBUG    | src.providers:generate:230 - Generating response from Cerebras with 2 messages
+2025-11-25 19:05:55 | INFO     | src.pipeline:actor_worker:257 - Actor worker 4 started
+2025-11-25 19:05:55 | DEBUG    | src.limiter:acquire:143 - Rate limit hit, waiting 8.43s before retry
+2025-11-25 19:05:55 | INFO     | src.pipeline:judge_worker:315 - Judge worker started
+2025-11-25 19:05:56 | ERROR    | src.providers:generate:266 - Cerebras generation failed: Error code: 404 - {'message': 'Model coder-70b does not exist or you do not have access to it.', 'type': 'not_found_error', 'param': 'model', 'code': 'model_not_found'}
+2025-11-25 19:05:56 | INFO     | src.telemetry:__init__:115 - CostTracker initialized
+2025-11-25 19:05:56 | DEBUG    | src.telemetry:track_error:184 - Tracked error for cerebras:coder-70b
+2025-11-25 19:05:56 | ERROR    | src.pipeline:actor_worker:301 - Actor worker 3 error: Error code: 404 - {'message': 'Model coder-70b does not exist or you do not have access to it.', 'type': 'not_found_error', 'param': 'model', 'code': 'model_not_found'}
+2025-11-25 19:05:56 | DEBUG    | src.limiter:acquire:143 - Rate limit hit, waiting 8.30s before retry
+2025-11-25 19:05:56 | ERROR    | src.providers:generate:266 - Cerebras generation failed: Error code: 404 - {'message': 'Model coder-70b does not exist or you do not have access to it.', 'type': 'not_found_error', 'param': 'model', 'code': 'model_not_found'}
+2025-11-25 19:05:56 | DEBUG    | src.telemetry:track_error:184 - Tracked error for cerebras:coder-70b
+2025-11-25 19:05:56 | ERROR    | src.pipeline:actor_worker:301 - Actor worker 0 error: Error code: 404 - {'message': 'Model coder-70b does not exist or you do not have access to it.', 'type': 'not_found_error', 'param': 'model', 'code': 'model_not_found'}
+2025-11-25 19:05:56 | DEBUG    | src.limiter:acquire:143 - Rate limit hit, waiting 8.22s before retry
+2025-11-25 19:05:56 | ERROR    | src.providers:generate:266 - Cerebras generation failed: Error code: 404 - {'message': 'Model coder-70b does not exist or you do not have access to it.', 'type': 'not_found_error', 'param': 'model', 'code': 'model_not_found'}
+2025-11-25 19:05:56 | DEBUG    | src.telemetry:track_error:184 - Tracked error for cerebras:coder-70b
+2025-11-25 19:05:56 | ERROR    | src.pipeline:actor_worker:301 - Actor worker 2 error: Error code: 404 - {'message': 'Model coder-70b does not exist or you do not have access to it.', 'type': 'not_found_error', 'param': 'model', 'code': 'model_not_found'}
+2025-11-25 19:05:56 | DEBUG    | src.limiter:acquire:143 - Rate limit hit, waiting 8.21s before retry
+2025-11-25 19:05:56 | ERROR    | src.providers:generate:266 - Cerebras generation failed: Error code: 404 - {'message': 'Model coder-70b does not exist or you do not have access to it.', 'type': 'not_found_error', 'param': 'model', 'code': 'model_not_found'}
+2025-11-25 19:05:56 | DEBUG    | src.telemetry:track_error:184 - Tracked error for cerebras:coder-70b
+2025-11-25 19:05:56 | ERROR    | src.pipeline:actor_worker:301 - Actor worker 1 error: Error code: 404 - {'message': 'Model coder-70b does not exist or you do not have access to it.', 'type': 'not_found_error', 'param': 'model', 'code': 'model_not_found'}
+2025-11-25 19:05:56 | DEBUG    | src.limiter:acquire:143 - Rate limit hit, waiting 8.22s before retry
+2025-11-25 19:05:57 | INFO     | src.pipeline:judge_worker:422 - Judge completed: 0 valid samples written to output/dataset.jsonl
+2025-11-25 19:05:57 | DEBUG    | __main__:run_pipeline:157 - Cleaning up async resources...
+2025-11-25 19:05:57 | INFO     | __main__:run_pipeline:161 - Async resources cleaned up
+2025-11-25 19:05:57 | WARNING  | __main__:generate:208 - Pipeline interrupted by user
